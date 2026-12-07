@@ -21,7 +21,7 @@ jobs:
       - name: Flake check
         run: nix flake check
       - name: Setup cachix
-        uses: cachix/cachix-action@v17
+        uses: cachix/cachix-action@v18
         with:
           name: ${{ env.CACHIX_CACHE_NAME }}
           signingKey: "${{ secrets.CACHIX_SIGNING_KEY }}"
